@@ -8,3 +8,5 @@
 3. Hallazgo principal 1 (según tu consigna)
 4. Hallazgo principal 2, con gráfico (según tu consigna)
 5. Recomendación final
+
+[[PRESENTACIÓNEN GAMMA](https://gamma.app/docs/Seguridad-y-prevencion-en-Ecolodge-Arroyo-Verde-dc4kt9d2lflcvdr)]
